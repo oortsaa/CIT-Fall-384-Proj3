@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Your Giga Pet</title>
+    <meta name="description" content="A cool thing made with Glitch">
+    <link id="favicon" rel="icon" href="https://glitch.com/edit/favicon-app.ico" type="image/x-icon">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#174b37">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <header class="site-header">
+      <a class="site-name" href="#top">The Giga Pet Lab</a>
+    </header>
+
+    <main id="top">
+      <!--  Page title block, same pattern as project 1's review-header -->
+      <header class="review-header">
+        <p class="eyebrow">Virtual pet <span aria-hidden="true">/</span> Megatron</p>
+        <h1>
+          This is your Giga Pet
+        </h1>
+        <p class="dek">Feed, play, exercise, and train your pet. Watch its stats change.</p>
+      </header>
+      
+      <section class="pet-container">
+      <section class="pet-image-container">
+         <!-- Replace pet image with your own pet image -->
+        <img class="pet-image" src="images/megatron.png" alt="Your Giga Pet">
+      </section>
+      <section class="dashboard">
+        <div>Name: <strong><span class="name"></span></strong></div>
+        <div>Weight: <strong><span class="weight"></span> pounds</strong></div>
+        <div>Happiness: <strong><span class="happiness"></span> tail wags (per min)</strong></div>
+<!-- my added intelligence stat, shown under the happiness text -->
+        <div>Intelligence: <strong><span class="intelligence"></span> IQ points</strong></div>
+        <div class="button-container">
+          <button class="treat-button">
+          Treat
+          </button>
+          <button class="play-button">
+          Play
+          </button>
+          <button class="exercise-button">
+          Exercise
+          </button>
+  <!-- added train button -->
+          <button class="train-button">
+          Train
+          </button>
+        </div>
+      </section>
+      </div>
+  <!--  noti box where the pet's comment shows after each button press non console method -->
+        <div class="pet-message"></div>
+  <!-- browser logs demo buttons that trigger browser-logged messages -->
+        <div class="button-container">
+          <button class="error404-button">
+            404 Error
+          </button>
+          <button class="typeerror-button">
+            TypeError
+          </button>
+          <button class="violation-button">
+            Violation
+          </button>
+          <button class="filter-button">
+            Filter Demo
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Your web-app is https, so your scripts need to be too -->
+    <script src="https://code.jquery.com/jquery-2.2.1.min.js"
+            integrity="sha256-gvQgAFzTH6trSrAWoH1iPo9Xc96QxSZ3feW6kem+O00="
+            crossorigin="anonymous"></script>
+  </body>
+</html>
